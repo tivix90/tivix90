@@ -20,5 +20,3 @@ Download the latest signed APK from the [Releases](https://github.com/tivix90/ti
 ## Disclaimer
 
 TiViX90 is an independent, unofficial personal project developed for the community. It is not affiliated with or endorsed by PROTON.
-
-TiViX90 is provided free of charge and is developed solely for non-commercial purposes.
