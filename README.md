@@ -1,8 +1,6 @@
 # TiViX90 — APK Releases
 
-Official APK distribution repository for **TiViX90**, an independent video player designed for ultrawide Android head units.
-
-TiViX90 supports online TV playback, channel browsing, video scaling, playback quality selection, and selected Proton head unit integrations.
+Official APK distribution repository for **TiViX90**, an independent streaming player designed for ultrawide Android head units.
 
 **Compatibility**
 - Screen target: Ultrawide landscape
